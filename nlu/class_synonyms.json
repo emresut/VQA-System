@@ -1,0 +1,38 @@
+{
+  "forest": [
+    "forest",
+    "orman",
+    "ormanlık alan",
+    "ağaçlık alan",
+    "ağaçlı alan",
+    "ağaçlık bölge"
+  ],
+  "water": [
+    "water",
+    "su",
+    "sulak alan",
+    "göl",
+    "su birikintisi",
+    "su alanı"
+  ],
+  "rocky": [
+    "rocky",
+    "taşlık alan",
+    "taşlık bölge",
+    "kayalık alan",
+    "kayalık bölge",
+    "kayalık",
+    "taşlı alan",
+    "taşlı bölge"
+  ],
+  "soil": [
+    "soil",
+    "kum",
+    "toprak",
+    "topraklık alan",
+    "toprak alan",
+    "toprak bölgesi",
+    "çamurlu alan",
+    "kumlu alan"
+  ]
+}
