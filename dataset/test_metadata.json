@@ -1,0 +1,51 @@
+ [
+  {
+    "filename": "test_forest_01.mp4",
+    "labels": {"forest": 0.8, "water": 0.0, "rocky": 0.0, "soil": 0.2}
+  },
+
+  {
+    "filename": "test_forest_02.mp4",
+    "labels": {"forest": 1.0, "water": 0.0, "rocky": 0.0, "soil": 0.0}
+  },
+
+  {
+    "filename": "test_rocky_soil_01.mp4",
+    "labels": {"forest": 0.0, "water": 0.0, "rocky": 0.6, "soil": 0.4}
+  },
+
+  {
+    "filename": "test_rocky_water_01.mp4",
+    "labels": {"forest": 0.0, "water": 0.3, "rocky": 0.7, "soil": 0.0}
+  },
+
+  {
+    "filename": "test_soil_01.mp4",
+    "labels": {"forest": 0.0, "water": 0.0, "rocky": 0.0, "soil": 1.0}
+  },
+
+  {
+    "filename": "test_water_01.mp4",
+    "labels": {"forest": 0.0, "water": 1.0, "rocky": 0.0, "soil": 0.0}
+  },
+
+  {
+    "filename": "test_water_forest_01.mp4",
+    "labels": {"forest": 0.2, "water": 0.7, "rocky": 0.0, "soil": 0.1}
+  },
+
+  {
+    "filename": "test_water_rocky_forest_01.mp4",
+    "labels": {"forest": 0.3, "water": 0.4, "rocky": 0.3, "soil": 0.0}
+  },
+
+  {
+    "filename": "test_water_soil_01.mp4",
+    "labels": {"forest": 0.0, "water": 0.7, "rocky": 0.0, "soil": 0.3}
+  },
+
+  {
+    "filename": "test_all_01.mp4",
+    "labels": {"forest": 0.3, "water": 0.5, "rocky": 0.1, "soil": 0.1}
+  }
+]
